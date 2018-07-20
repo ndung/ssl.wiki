@@ -54,6 +54,6 @@ within the /etc/httpd/conf.d directory, edit vhost.conf:
         SSLCipherSuite SSLCipherSuite "EECDH+ECDSA+AESGCM EECDH+aRSA+AESGCM EECDH+ECDSA+SHA384 EECDH+ECDSA+SHA256 EECDH+aRSA+SHA384 EECDH+aRSA+SHA256 EECDH+aRSA+RC4 EECDH EDH+aRSA !RC4 !aNULL !eNULL !LOW !3DES !MD5 !EXP !PSK !SRP !DSS"
     </VirtualHost>
 
-sudo firewall-cmd --zone=public --permanent --add-port=8009/tcp
+`sudo firewall-cmd --zone=public --permanent --add-port=8009/tcp`
 
-systemctl restart httpd.service
+`systemctl restart httpd.service`
