@@ -1,10 +1,10 @@
 `yum install httpd-devel apr apr-devel apr-util apr-util-devel gcc gcc-c++ make autoconf libtool`
 
-`wget http://www.eu.apache.org/dist/tomcat/tomcat-connectors/jk/tomcat-connectors-1.2.41-src.tar.gz`
+`wget http://www.us.apache.org/dist/tomcat/tomcat-connectors/jk/tomcat-connectors-1.2.43-src.tar.gz`
 
-`tar -xvzf tomcat-connectors-1.2.41-src.tar.gz`
+`tar -xvzf tomcat-connectors-1.2.43-src.tar.gz`
 
-`cd tomcat-connectors-1.2.41-src/native`
+`cd tomcat-connectors-1.2.43-src/native`
 
 `./configure --with-apxs=/usr/sbin/apxs` or `./configure --with-apxs=/usr/sbin/apxs --enable-api-compatibility` or `./configure --with-apxs=/usr/bin/apxs`
 
