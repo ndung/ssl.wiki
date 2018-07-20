@@ -38,6 +38,12 @@ within the /etc/httpd/conf directory, create workers.properties:
 
 within the /etc/httpd/conf.d directory, edit vhost.conf:
 
+    <VirtualHost *:80>
+        ServerAdmin webmaster@example.com
+        ServerName example.com
+        Redirect / https://example.com/
+    </VirtualHost>
+
     <VirtualHost *:443>
         ServerAdmin webmaster@example.com
         ServerName example.com
