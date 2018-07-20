@@ -4,6 +4,8 @@
 
 `systemctl start httpd`
 
+`sudo certbot --apache -d example.com`
+
 in firewalld:
 
 `sudo firewall-cmd --add-service=http`
@@ -17,5 +19,3 @@ in iptables:
 `sudo iptables -I INPUT -p tcp -m tcp --dport 80 -j ACCEPT`
 
 `sudo iptables -I INPUT -p tcp -m tcp --dport 443 -j ACCEPT`
-
-`sudo certbot --apache -d example.com`
