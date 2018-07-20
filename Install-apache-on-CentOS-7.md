@@ -1,4 +1,3 @@
-## Install apache on CentOS 7
 `yum install httpd`
 
 within the /etc/httpd/conf.d directory, create vhost.conf:
