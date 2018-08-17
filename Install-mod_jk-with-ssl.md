@@ -43,7 +43,8 @@ within the /etc/httpd/conf.d directory, edit vhost.conf:
         ServerName example.com
         Redirect / https://example.com/
     </VirtualHost>
-
+    
+    NameVirtualHost *:443
     <VirtualHost *:443>
         ServerAdmin webmaster@example.com
         ServerName example.com
