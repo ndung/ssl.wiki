@@ -11,6 +11,7 @@ for CentOS 6:
 `systemctl start httpd`
 
 for CentOS 7: `sudo certbot --apache -d example.com`
+
 for CentOS 6: `./certbot-auto --apache -d example.com`
 
 in firewalld:
