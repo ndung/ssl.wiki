@@ -1,6 +1,12 @@
 `yum install epel-release`
 
-`yum install httpd mod_ssl python-certbot-apache`
+`yum install httpd mod_ssl`
+
+for CentOS 7:
+`yum install python-certbot-apache`
+
+for CentOS 6:
+`wget https://dl.eff.org/certbot-auto`
 
 `systemctl start httpd`
 
