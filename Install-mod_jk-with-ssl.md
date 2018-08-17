@@ -62,4 +62,6 @@ within the /etc/httpd/conf.d directory, edit vhost.conf:
 
 `sudo firewall-cmd --zone=public --permanent --add-port=8009/tcp`
 
+`setenforce 0`
+
 `systemctl restart httpd.service`
